@@ -6,7 +6,7 @@
 [![Windows](https://github.com/grodansparadis/vscpl2drv-template/actions/workflows/build-windows.yml/badge.svg?branch=master)](https://github.com/grodansparadis/vscpl2drv-template/actions/workflows/build-windows.yml?query=branch%3Amaster+is%3Asuccess)
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 
-<img src="https://vscp.org/images/logo.png" width="100">
+<img src="./logo.png" width="100">
 
   * **Available for**: Linux (Including Raspberry Pi 32/64-bit), Windows, MacOS
   * **Driver Linux**: libvscpl2drv-template.so
