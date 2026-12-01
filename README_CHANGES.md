@@ -7,6 +7,9 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+## v2026.12.1 - 2026-12-01
+
+- Build against vscp v26.12.1.3 (was d75d4f5c6)
 - Fix: after a driver instance was closed (also after a failed open) the next VSCPOpen in the same process crashed, because close() dropped all loggers and shut spdlog down. The instance's logger is now replaced by one without sinks, and the thread pool is created only once
 - Fix: a second instance in the same process threw when it registered its logger (the name was taken)
 - Fix: VSCPWrite leaked the copy of the event when the send queue was full; it now frees it and returns CANAL_ERROR_FIFO_FULL
