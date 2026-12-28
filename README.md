@@ -8,6 +8,8 @@
 
 <img src="./logo.png" width="100">
 
+**Documentation:** <https://grodansparadis.github.io/vscpl2drv-template/>
+
   * **Available for**: Linux (Including Raspberry Pi 32/64-bit), Windows, MacOS
   * **Driver Linux**: libvscpl2drv-template.so
   * **Driver Windows**: vscpl2drv-template.dll
