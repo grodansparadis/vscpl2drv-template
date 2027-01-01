@@ -2,7 +2,7 @@
 #
 # Build instructions for the vscpl2drv-template driver.
 #
-# Copyright (c) 2000-2026 Åke Hedman and contributors, the VSCP Project
+# Copyright (c) 2000-2027 Åke Hedman and contributors, the VSCP Project
 #
 # SPDX-License-Identifier: MIT
 #
